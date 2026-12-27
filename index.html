@@ -1,28 +1,93 @@
 ---
 layout: default
 title: Home
+homepage: true
+description: "zhouyelihua — iOS developer and computer vision enthusiast exploring 3D vision and point-cloud processing."
 ---
 
-{% include intro.html %}
-<div class="thetimenow-embeddable-clock" data-type="clock" data-font-color="#000000" data-border-color="#000000" data-background-color="#ffffff" data-font-size="60" data-location-type="timezone" data-location-id="115" > <a href="http://zh.thetimenow.com/pst/pacific_standard_time" target="_blank">© The Time Now</a> </div> 
-<script type="text/javascript" src="http://zh.thetimenow.com/ttn-embed.min.js"></script>
-<section class="post-list">
-  <div class="container">
-    {% for post in site.posts %}
-      {% unless post.next %}
-        <h2 class="category-title">{{ post.date | date: '%Y' }}</h2>
-      {% else %}
-        {% capture year %}{{ post.date | date: '%Y' }}{% endcapture %}
-        {% capture nyear %}{{ post.next.date | date: '%Y' }}{% endcapture %}
-        {% if year != nyear %}
-          <h2 class="category-title">{{ post.date | date: '%Y' }}</h2>
-        {% endif %}
-      {% endunless %}
-      <article class="post-item">
-        <span class="post-meta date-label">{{ post.date | date: "%b %d" }}</span>
-        <div class="article-title"><a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></div>
-      </article>
-    {% endfor %}
-  </div>
+<div class="home-page">
+  <section class="home-hero">
+    <div class="container home-hero-inner">
+      <div class="home-hero-copy">
+        <p class="home-eyebrow"><span aria-hidden="true"></span> iOS · Computer Vision · 3D</p>
+        <h1>Hi, I'm <span>{{ site.author.name }}</span>.</h1>
+        <p class="home-lead">{{ site.author.bio }}</p>
+        <div class="home-actions">
+          <a class="home-button home-button-primary" href="#projects">Explore my work <span aria-hidden="true">&rarr;</span></a>
+          <a class="home-text-link" href="https://github.com/zhouyelihua">GitHub profile</a>
+        </div>
+      </div>
+      <div class="home-hero-art" aria-hidden="true">
+        <div class="home-orbit home-orbit-outer"></div>
+        <div class="home-orbit home-orbit-inner"></div>
+        <div class="home-art-card">
+          <span class="home-art-label">CURRENT INTERESTS</span>
+          <span class="home-art-topic">Computer vision</span>
+          <span class="home-art-topic">3D perception</span>
+          <span class="home-art-topic">iOS development</span>
+          <span class="home-art-mark">CV<span>/</span>3D</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-</section>
+  <section class="home-section" id="projects">
+    <div class="container">
+      <div class="home-section-heading">
+        <div>
+          <p class="home-eyebrow">SELECTED WORK</p>
+          <h2>Projects</h2>
+        </div>
+        <a class="home-text-link" href="https://github.com/zhouyelihua?tab=repositories">All repositories <span aria-hidden="true">&rarr;</span></a>
+      </div>
+
+      <div class="home-project-grid">
+        <article class="home-project-card">
+          <span class="home-project-index">01</span>
+          <p class="home-project-type">3D SCANNING · C++</p>
+          <h3><a href="https://github.com/zhouyelihua/TurnCalib" target="_blank" rel="noopener noreferrer">TurnCalib</a></h3>
+          <p>A point-cloud registration approach for turntable-based 3D scanning systems.</p>
+          <a class="home-card-link" href="https://github.com/zhouyelihua/TurnCalib" target="_blank" rel="noopener noreferrer" aria-label="View TurnCalib on GitHub">&rarr;</a>
+        </article>
+
+        <article class="home-project-card">
+          <span class="home-project-index">02</span>
+          <p class="home-project-type">COMPUTER VISION · 3D</p>
+          <h3><a href="https://github.com/zhouyelihua/3DUNDERWORLD-Structured-Light-Scanner" target="_blank" rel="noopener noreferrer">Structured Light Scanner</a></h3>
+          <p>A high-accuracy structured-light scanner project for 3D reconstruction.</p>
+          <a class="home-card-link" href="https://github.com/zhouyelihua/3DUNDERWORLD-Structured-Light-Scanner" target="_blank" rel="noopener noreferrer" aria-label="View Structured Light Scanner on GitHub">&rarr;</a>
+        </article>
+
+        <article class="home-project-card">
+          <span class="home-project-index">03</span>
+          <p class="home-project-type">iOS · OBJECTIVE-C</p>
+          <h3><a href="https://github.com/zhouyelihua/YHPullDownMenu" target="_blank" rel="noopener noreferrer">YHPullDownMenu</a></h3>
+          <p>A reusable pull-down menu component for iOS interfaces.</p>
+          <a class="home-card-link" href="https://github.com/zhouyelihua/YHPullDownMenu" target="_blank" rel="noopener noreferrer" aria-label="View YHPullDownMenu on GitHub">&rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-writing" id="writing">
+    <div class="container">
+      <div class="home-section-heading">
+        <div>
+          <p class="home-eyebrow">FROM THE BLOG</p>
+          <h2>Notes &amp; writing</h2>
+        </div>
+        <a class="home-text-link" href="{{ '/feed.xml' | relative_url }}">RSS feed <span aria-hidden="true">&rarr;</span></a>
+      </div>
+
+      <div class="home-post-list">
+        {% for post in site.posts %}
+          <article class="home-post">
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
+            <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+            <span class="home-post-arrow" aria-hidden="true">&rarr;</span>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+</div>

@@ -1,12 +1,11 @@
 
 # SEO settings
-title: "拼命奔跑的大蜗牛"
+title: "zhouyelihua"
 title2: "" # default: ""
-description: "昨夜星辰昨夜风"
-keywords: "machine learning,cv,nlp,c++,algorithm"
-url: https://github.com/zhouyelihua # site url
-baseurl: "/zhouyelihua.github.io" # apply repo name if use it under gh-pages branch
-# baseurl: null # apply null if repo name is something like username.github.io
+description: "iOS developer and computer vision enthusiast exploring 3D vision and point-cloud processing."
+keywords: "iOS, computer vision, 3D vision, point clouds, C++"
+url: https://makercradle.com
+baseurl: ""
 
 repo: https://github.com/zhouyelihua/zhouyelihua.github.io
 disqus_shortname: "snail"
@@ -27,13 +26,13 @@ sass:
 
 # Author settings
 author:
-  name     : "a running-snail"
-  job      : "R&D Software Engineer..."
-  bio      : "冰冷的机器将改变冰冷的世界...."
-  thumb    : /images/author.jpg
+  name     : "zhouyelihua"
+  job      : "iOS Developer & Computer Vision Enthusiast"
+  bio      : "I build iOS apps and explore computer vision, 3D vision, and point-cloud processing."
+  thumb    : /assets/images/author.jpg
   email    : yeahpingye@gmail.com
-  url      : https://github.com/zhouyelihua/zhouyelihua.github.io
-  github   : https://github.com/zhouyelihua/zhouyelihua.github.io
+  url      : https://github.com/zhouyelihua
+  github   : https://github.com/zhouyelihua
 
 # social settings
 og_locale: "en_US"
