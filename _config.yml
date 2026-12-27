@@ -1,10 +1,9 @@
-
 # SEO settings
-title: "zhouyelihua"
-title2: "" # default: ""
-description: "iOS developer and computer vision enthusiast exploring 3D vision and point-cloud processing."
-keywords: "iOS, computer vision, 3D vision, point clouds, C++"
-url: https://makercradle.com
+title: "Yuping Ye"
+title2: " · 叶于平"
+description: "Ph.D. (UCAS), School of Smart Ocean Science and Technology, Fujian University of Technology — Marine Machine Vision, Underwater 3D Reconstruction, and Structured Light Metrology."
+keywords: "Yuping Ye, 叶于平, Fujian University of Technology, marine machine vision, underwater 3D reconstruction, structured light, point cloud, computer vision, computer graphics"
+url: https://zhouyelihua.github.io
 baseurl: ""
 
 repo: https://github.com/zhouyelihua/zhouyelihua.github.io
@@ -26,13 +25,22 @@ sass:
 
 # Author settings
 author:
-  name     : "zhouyelihua"
-  job      : "iOS Developer & Computer Vision Enthusiast"
-  bio      : "I build iOS apps and explore computer vision, 3D vision, and point-cloud processing."
-  thumb    : /assets/images/author.jpg
-  email    : yeahpingye@gmail.com
-  url      : https://github.com/zhouyelihua
-  github   : https://github.com/zhouyelihua
+  name       : "Yuping Ye"
+  cn_name    : "叶于平"
+  degree     : "Ph.D. in Engineering, University of Chinese Academy of Sciences"
+  job        : "School of Smart Ocean Science and Technology, Fujian University of Technology"
+  cn_job     : "福建理工大学 · 智慧海洋科学技术学院"
+  office     : "Room 3203, School of Smart Ocean Science and Technology, FJUT"
+  cn_office  : "智慧海洋科学技术学院3203办公室"
+  vision_cn  : "为海洋机器装上“敏锐”“智慧”的眼睛"
+  vision_en  : "Giving Marine Robots Sharp & Intelligent Eyes"
+  bio        : "I research marine machine vision, underwater robot visual localization, 3D structured light optical metrology, and 3D point-cloud & facial modeling."
+  thumb      : /assets/images/profile.png
+  email      : yeahpingye@gmail.com
+  url        : https://faculty.fjut.edu.cn/YupingYe/zh_CN/index.htm
+  github     : https://github.com/zhouyelihua
+  scholar    : https://scholar.google.com/citations?user=KyKERFMAAAAJ&hl=en
+  fjut       : https://faculty.fjut.edu.cn/YupingYe/zh_CN/index.htm
 
 # social settings
 og_locale: "en_US"

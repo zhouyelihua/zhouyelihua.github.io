@@ -1,0 +1,556 @@
+﻿journals:
+  - id: 20
+    year: "2026"
+    category: "optical"
+    top: false
+    title: "Editorial for the Special Issue “Advancements in Optical Measurement Techniques and Applications”"
+    authors: "<strong>Yuping Ye</strong>, Juan Zhao"
+    venue: "Photonics"
+    badges:
+      - text: "SCI"
+        type: "sci"
+      - text: "JCR Q2"
+        type: "q2"
+      - text: "Editorial"
+        type: "role"
+
+  - id: 19
+    year: "2026"
+    category: "face"
+    top: true
+    title: "CF-GAT: Curvature-fused Graph Attention Network for High-Precision Unordered Facial Point Cloud Landmark Detection"
+    authors: "Juncheng Han, <strong>Yuping Ye#</strong>, Xintong Yang, Juan Zhao, Zhan Song"
+    venue: "IEEE Transactions on Circuits and Systems for Video Technology (Accepted)"
+    badges:
+      - text: "中科院1区 TOP"
+        type: "top"
+      - text: "IF = 11.1"
+        type: "if"
+      - text: "JCR Q1"
+        type: "q1"
+      - text: "Co-First Author"
+        type: "role"
+    links:
+      - label: "CAS News"
+        url: "https://english.cas.cn/newsroom/research-news/202603/t20260303_1151362.shtml"
+      - label: "EurekAlert! (AAAS)"
+        url: "https://www.eurekalert.org/news-releases/1118496"
+      - label: "Xinhua News"
+        url: "https://english.news.cn/20260305/0f08f0d3e35b4f7888c60fc655f76291/c.html"
+    note: "Reported by CAS Official Website, AAAS EurekAlert!, Xinhua News, and China Daily."
+
+  - id: 18
+    year: "2025"
+    category: "optical"
+    top: true
+    title: "Accurate line laser-assisted iterative monocular phase measurement deflectometry"
+    authors: "Siyuan Hao, <strong>Yuping Ye#</strong>, Zhan Song, Nan Gao, Zhaozong Meng, Zonghua Zhang"
+    venue: "Optics and Laser Technology"
+    badges:
+      - text: "中科院2区 TOP"
+        type: "top"
+      - text: "JCR Q1"
+        type: "q1"
+      - text: "SCI"
+        type: "sci"
+      - text: "Co-First Author"
+        type: "role"
+
+  - id: 17
+    year: "2025"
+    category: "optical"
+    top: true
+    title: "High-Precision Underwater Turbidity Removal for 3D Structured Light Reconstruction Using Division-of-Focal-Plane Polarization"
+    authors: "Juncheng Han, <strong>Yuping Ye#*</strong>, Jixin Liang, Juan Zhao, Yi Chen, Xiujing Gao, Zhan Song"
+    venue: "ISPRS Journal of Photogrammetry and Remote Sensing"
+    badges:
+      - text: "中科院1区 TOP"
+        type: "top"
+      - text: "IF = 12.2"
+        type: "if"
+      - text: "SCI"
+        type: "sci"
+      - text: "Co-First & Co-Corresponding"
+        type: "role"
+
+  - id: 16
+    year: "2025"
+    category: "industrial"
+    top: true
+    title: "A novel calibration method for uniaxial MEMS-based structured light system with linear transition function"
+    authors: "<strong>Yuping Ye</strong>, Gang Zhou, Xiujing Gao, Zhenghui Hu, Yi Chen, Zhao Song, Zhan Song"
+    venue: "Measurement, 2025"
+    badges:
+      - text: "中科院2区"
+        type: "q1"
+      - text: "JCR Q1"
+        type: "q1"
+      - text: "SCI"
+        type: "sci"
+
+  - id: 15
+    year: "2025"
+    category: "face"
+    top: false
+    title: "Parametric 3D Human Modeling with Biharmonic SMPL"
+    authors: "Yin Chen, <strong>Yuping Ye</strong>, Weiwei Xu, Qiliang Yang, Qizhen Zhou"
+    venue: "Computers & Graphics, 2025"
+    badges:
+      - text: "SCI"
+        type: "sci"
+      - text: "CCF-C"
+        type: "ccf"
+      - text: "JCR Q2"
+        type: "q2"
+
+  - id: 14
+    year: "2025"
+    category: "industrial"
+    top: true
+    title: "Automated Precise 3D Measurement of Featureless Surfaces Assisted by Laser Grids Projection"
+    authors: "Jixin Liang, <strong>Yuping Ye#</strong>, Di Wu, Bin Ren, Zhan Song"
+    venue: "IEEE Transactions on Instrumentation & Measurement"
+    badges:
+      - text: "中科院2区 TOP"
+        type: "top"
+      - text: "JCR Q1"
+        type: "q1"
+      - text: "SCI"
+        type: "sci"
+      - text: "Co-First Author"
+        type: "role"
+
+  - id: 13
+    year: "2024"
+    category: "industrial"
+    top: true
+    title: "Accuracy of a Novel Stereophotogrammetry System for Full-Arch Digital Implant Impressions: An In Vitro Study and Clinical Case"
+    authors: "<strong>Yuping Ye</strong>, Feifei Gu, Jixin Liang, Zhenzhong Tang, Zhan Song"
+    venue: "Measurement, 2024"
+    badges:
+      - text: "中科院2区 TOP"
+        type: "top"
+      - text: "JCR Q1"
+        type: "q1"
+      - text: "SCI"
+        type: "sci"
+    links:
+      - label: "Commercial Product"
+        url: "https://ewinna.com/cpzs"
+    note: "Technology commercialized and deployed in clinical products by Chengdu Ewinna (成都宜云公司技术落地销售)."
+
+  - id: 12
+    year: "2024"
+    category: "face"
+    top: false
+    title: "A Detail-Preserving Method for Medial Mesh Computation in Triangular Meshes"
+    authors: "Bingchuan Li, <strong>Yuping Ye</strong>, Junfeng Yao, Yong Yang, Weixing Xie, Mengyuan Ge"
+    venue: "Graphical Models, 2024"
+    badges:
+      - text: "CCF-B"
+        type: "ccf"
+      - text: "SCI"
+        type: "sci"
+      - text: "JCR Q2"
+        type: "q2"
+    links:
+      - label: "XMU News"
+        url: "https://cdmc.xmu.edu.cn/info/1002/3803.htm"
+
+  - id: 11
+    year: "2024"
+    category: "industrial"
+    top: false
+    title: "High-efficiency Automated Triaxial Robot Grasping System for Motor Rotors Using 3D Structured Light Sensor"
+    authors: "Jixin Liang, <strong>Yuping Ye#</strong>, Di Wu, Siyuan Chen, Zhan Song"
+    venue: "Machine Vision and Applications, 35, 132, 2024"
+    badges:
+      - text: "SCI"
+        type: "sci"
+      - text: "JCR Q2"
+        type: "q2"
+      - text: "Co-First Author"
+        type: "role"
+
+  - id: 10
+    year: "2024"
+    category: "face"
+    top: false
+    title: "Retargeting of Facial Model for Unordered Dense Point Cloud"
+    authors: "<strong>Yuping Ye</strong>, Juncheng Han, Jixin Liang, Di Wu, Zhan Song"
+    venue: "Computers & Graphics, 122, 2024"
+    badges:
+      - text: "SCI"
+        type: "sci"
+      - text: "CCF-C"
+        type: "ccf"
+      - text: "JCR Q2"
+        type: "q2"
+    links:
+      - label: "Code"
+        url: "https://github.com/confSmiPaper4/FacialRetargetingFrUnPC"
+        kind: "code"
+
+  - id: 9
+    year: "2023"
+    category: "industrial"
+    top: false
+    title: "SGVM: Semantic-Guided Variational Model for Sealing Nail Defect Extraction within Albedo Domain via Photometric Stereo"
+    authors: "Fang Liu, Wei Cao, <strong>Yuping Ye</strong>, Feifei Gu, Shiyang Long, Zhan Song"
+    venue: "IEEE Access, vol. 11, pp. 121882–121891, 2023"
+    badges:
+      - text: "SCI"
+        type: "sci"
+      - text: "JCR Q2"
+        type: "q2"
+
+  - id: 8
+    year: "2023"
+    category: "optical"
+    top: false
+    title: "A Polarized Structured Light Method for the 3D Measurement of High-Reflective Surfaces"
+    authors: "Jixin Liang, <strong>Yuping Ye#</strong>, Feifei Gu, Jiankai Zhang, Juan Zhao, Zhan Song"
+    venue: "Photonics, no. 6, 695, 2023"
+    badges:
+      - text: "SCI"
+        type: "sci"
+      - text: "CSOE-T3"
+        type: "q2"
+      - text: "JCR Q3"
+        type: "q2"
+      - text: "Co-First Author"
+        type: "role"
+
+  - id: 7
+    year: "2023"
+    category: "optical"
+    top: true
+    title: "A novel triangular stereo model for 3D reconstruction of uniaxial MEMS-based structured light system"
+    authors: "<strong>Yuping Ye</strong>, Siyuan Hao, Zhan Song, Feifei Gu, Juan Zhao"
+    venue: "Optics and Lasers in Engineering, vol. 166, 107596, 2023"
+    badges:
+      - text: "JCR Q1"
+        type: "q1"
+      - text: "SCI"
+        type: "sci"
+
+  - id: 6
+    year: "2023"
+    category: "optical"
+    top: true
+    title: "CSIE: Coded strip-patterns image enhancer embedded in structured light-based methods"
+    authors: "Wei Cao, Ruiping Wang, <strong>Yuping Ye*</strong>, Chu Shi, Zhan Song"
+    venue: "Optics and Lasers in Engineering, vol. 166, 107561, 2023"
+    badges:
+      - text: "JCR Q1"
+        type: "q1"
+      - text: "SCI"
+        type: "sci"
+      - text: "Co-First Author"
+        type: "role"
+
+  - id: 5
+    year: "2022"
+    category: "face"
+    top: false
+    title: "High-fidelity 3D real-time facial animation using infrared structured light sensing system"
+    authors: "<strong>Yuping Ye</strong>, Zhan Song, Juan Zhao"
+    venue: "Computers & Graphics, vol. 104, pp. 46–58, 2022"
+    badges:
+      - text: "SCI"
+        type: "sci"
+      - text: "CCF-C"
+        type: "ccf"
+      - text: "JCR Q2"
+        type: "q2"
+    links:
+      - label: "ScienceNet"
+        url: "https://news.sciencenet.cn/htmlnews/2024/4/521891.shtm"
+      - label: "People's Daily"
+        url: "https://www.gov.cn/yaowen/liebiao/202405/content_6954461.htm"
+    note: "Featured in special reports by ScienceNet (科学网) and People's Daily (人民日报)."
+
+  - id: 4
+    year: "2020"
+    category: "face"
+    top: false
+    title: "SIAT-3DFE: A High-Resolution 3D Facial Expression Dataset"
+    authors: "<strong>Yuping Ye</strong>, Zhan Song, Junguang Guo, Yu Qiao"
+    venue: "IEEE Access, vol. 8, pp. 48205–48211, 2020"
+    badges:
+      - text: "SCI"
+        type: "sci"
+      - text: "JCR Q2"
+        type: "q2"
+    links:
+      - label: "Dataset"
+        url: "https://github.com/CIESIAT/SIAT-3DFE"
+        kind: "code"
+
+  - id: 3
+    year: "2020"
+    category: "optical"
+    top: true
+    title: "Accurate infrared structured light sensing system for dynamic 3D acquisition"
+    authors: "<strong>Yuping Ye</strong>, Hongguang Chang, Zhan Song, Juan Zhao"
+    venue: "Applied Optics, 59(17), E80–E88, 2020"
+    badges:
+      - text: "SCI"
+        type: "sci"
+      - text: "CSOE-T2"
+        type: "q1"
+      - text: "CAS Instrument 2024"
+        type: "top"
+    links:
+      - label: "PDF"
+        url: "https://github.com/zhouyelihua/AO/blob/main/AO-%20An%20Accurate%20-%20Ye%20LEAD.pdf"
+        kind: "code"
+      - label: "CAS 2024 List"
+        url: "http://old2022.bulletin.cas.cn/zgkxyyk/ch/reader/view_news.aspx?id=20240824204713001"
+    note: "70,000+ views within 2 months, received Letter of Appreciation from Optica/OSA; selected into CAS 2024 Self-Developed Scientific Instruments List."
+
+  - id: 2
+    year: "2020"
+    category: "optical"
+    top: false
+    title: "Eliminating the Effect of Reflectance Properties on Reconstruction in Stripe Structured Light System"
+    authors: "Zhao Song, Zhan Song, <strong>Yuping Ye</strong>"
+    venue: "Sensors, 20(22), 6564, 2020"
+    badges:
+      - text: "SCI"
+        type: "sci"
+      - text: "JCR Q2"
+        type: "q2"
+
+  - id: 1
+    year: "2017"
+    category: "industrial"
+    top: false
+    title: "Method for calibration accuracy improvement of projector-camera-based structured light system"
+    authors: "Lei Nie, <strong>Yuping Ye</strong>, Zhan Song"
+    venue: "Optical Engineering, 56(7), 074101, 2017"
+    badges:
+      - text: "SCI"
+        type: "sci"
+      - text: "CSOE-T3"
+        type: "q2"
+
+conferences:
+  - id: 27
+    year: "2026"
+    title: "Sub-Millimeter Motion Tracking and Precision Assembly of Handheld Targets Guided by Structured-Light Dynamic Vision"
+    authors: "Yuan Zhang, Jixin Liang, <strong>Yuping Ye</strong>, Zhan Song"
+    venue: "IEEE International Conference on Robotics and Biomimetics (ROBIO), 2026"
+    tags: ["ROBIO 2026"]
+
+  - id: 26
+    year: "2026"
+    title: "A normalized tangent model for 3D reconstruction using a uniaxial MEMS structured-light system"
+    authors: "Yixin Zhuang, Shanhao Mei, Yukun Zhu, <strong>Yuping Ye*</strong>"
+    venue: "ITAM, 2026"
+    tags: ["Best Paper Award", "Corresponding Author"]
+    highlight: true
+    link: "https://mp.weixin.qq.com/s/C3BgD5lgr7BWy0fAYlYISQ"
+    link_label: "Award News"
+
+  - id: 25
+    year: "2026"
+    title: "An Efficient and Accurate Registration for Structured Light based Intraoral Scanning"
+    authors: "Xinzhou Du, <strong>Yuping Ye</strong>, Yixin Zhuang, Juan Zhao, Zhan Song"
+    venue: "IEEE International Conference on Image Processing (ICIP), 2026 (Accepted)"
+    tags: ["CCF-C", "EI"]
+
+  - id: 24
+    year: "2026"
+    title: "Efficient 3D Face Reconstruction in Spherical Coordinates with a High-Throughput Structured-Light System"
+    authors: "Bin Ren, <strong>Yuping Ye</strong>, Zhan Song"
+    venue: "ICCA, 2026"
+    tags: ["EI"]
+
+  - id: 23
+    year: "2026"
+    title: "Explicit Analytical Reconstruction and Global Geometric Constraints for Micron-Level Telecentric 3D Metrology"
+    authors: "Zhenhua Liu, <strong>Yuping Ye</strong>, Jixin Liang, Feifei Gu, Zhan Song"
+    venue: "International Conference on Pattern Recognition (ICPR), 2026"
+    tags: ["CCF-C", "Oral"]
+    highlight: true
+
+  - id: 22
+    year: "2025"
+    title: "High-Precision 3D Reconstruction Method for Bleached Coral Reefs Using Binary Structured Light"
+    authors: "Chun Chen, Heshan Lin, Degang Jiang, Fang Wang, Di Wu, Yixin Zhuang, <strong>Yuping Ye*</strong>"
+    venue: "OMTA, 2025 (Accepted)"
+    tags: ["EI", "Corresponding Author"]
+
+  - id: 21
+    year: "2025"
+    title: "Development of a Digital Impression Positioning Device for Dental Implantology"
+    authors: "Zhenzhong Tang, <strong>Yuping Ye</strong>, Shiqi Luo, Feifei Gu"
+    venue: "The 13th International Conference on Image and Graphics (ICIG), 2025"
+    tags: ["CCF-C", "EI"]
+
+  - id: 20
+    year: "2025"
+    title: "High-Precision 4D Face Imaging System Using Multi-Band Structured Light"
+    authors: "Di Wu, <strong>Yuping Ye</strong>, Bin Ren, Zhan Song"
+    venue: "3DBODY.TECH (Accepted)"
+    tags: ["Accepted"]
+
+  - id: 19
+    year: "2025"
+    title: "Accurate 3D Facial Paralysis Analysis Using Multi-View Infrared Structured Light System"
+    authors: "Di Wu, <strong>Yuping Ye</strong>, Jixin Liang, Shiyang Long, Zhan Song"
+    venue: "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2025"
+    tags: ["CCF-B", "EI"]
+    highlight: true
+
+  - id: 18
+    year: "2024"
+    title: "High-precision 3D Facial Landmark Detection with Curvature-fused Graph Attention Network"
+    authors: "Juncheng Han, <strong>Yuping Ye</strong>, Di Wu, Shiyang Long, Zhan Song"
+    venue: "IEEE International Conference on Bioinformatics and Biomedicine (BIBM), 2024"
+    tags: ["CCF-B", "EI"]
+    highlight: true
+    link: "https://github.com/CCtwelve/Face-dataset/tree/main"
+    link_label: "Code"
+
+  - id: 17
+    year: "2023"
+    title: "High-accuracy 3D Reconstruction of MEMS Mirrors with Linear Transition Function"
+    authors: "Hongyu Sun, Siyuan Hao, <strong>Yuping Ye*</strong>, Juan Zhao, Zhan Song"
+    venue: "2nd International Conference on Optical Imaging and Measurement (ICOIM), Xi'an, China, pp. 7–13, 2023"
+    tags: ["EI", "Corresponding Author"]
+
+  - id: 16
+    year: "2023"
+    title: "360 degree unique and robust matching method for the infrared optical features of handheld target"
+    authors: "Junkai Duan, Zhan Song, <strong>Yuping Ye</strong>, Feifei Gu"
+    venue: "Proc. SPIE 13070, Speckle 2023: VIII International Conference on Speckle Metrology, 1307003"
+    tags: ["EI"]
+
+  - id: 15
+    year: "2023"
+    title: "Adaptive Head Pose Estimation With Realtime Structured Light"
+    authors: "Yijun Wang, <strong>Yuping Ye</strong>, Feifei Gu, Zhan Song, Xiaodong Bai"
+    venue: "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2023"
+    tags: ["CCF-B", "EI"]
+    highlight: true
+
+  - id: 14
+    year: "2023"
+    title: "3D Fingerprint Reconstruction and Registration Based on Binocular Structured Light"
+    authors: "Jingjing Wang, <strong>Yuping Ye</strong>, Wei Cao, Juan Zhao, Zhan Song"
+    venue: "Chinese Conference on Biometric Recognition (CCBR), Springer, pp. 73–84, 2023"
+    tags: ["EI"]
+
+  - id: 13
+    year: "2023"
+    title: "Automated Triaxial Robot Grasping System for Motor Rotors Using 3D Structured Light Sensor"
+    authors: "Jixin Liang, <strong>Yuping Ye</strong>, Siyuan Chen, Zhan Song"
+    venue: "IEEE International Conference on Robotics and Biomimetics (ROBIO), 2023"
+    tags: ["EI"]
+
+  - id: 12
+    year: "2023"
+    title: "A Quick Means for the Burnt Skin Area Calculation via Multiple-view Structured Light Sensors"
+    authors: "Di Wu, <strong>Yuping Ye</strong>, Feifei Gu, Zhan Song"
+    venue: "IEEE International Conference on Robotics and Biomimetics (ROBIO), 2023"
+    tags: ["EI"]
+
+  - id: 11
+    year: "2023"
+    title: "An Efficient 3D Registration Means for Dense Point Clouds Obtained by a Real-Time Structured Light System"
+    authors: "Yijun Wang, <strong>Yuping Ye</strong>, Zhan Song"
+    venue: "IEEE International Conference on Real-time Computing and Robotics (RCAR), pp. 239–244, 2023"
+    tags: ["EI"]
+
+  - id: 10
+    year: "2023"
+    title: "A Few-shot Learning Method for the Defect Inspection of Lithium Battery Sealing Nails"
+    authors: "Chuan Xu, <strong>Yuping Ye</strong>, Jiankai Zhang, Zhan Song, Juan Zhao, Feifei Gu"
+    venue: "4th International Conference on Computing, Networks and Internet of Things (CNIOT '23), ACM, pp. 983–989, 2023"
+    tags: ["EI"]
+
+  - id: 9
+    year: "2022"
+    title: "CSIE: Coded Strip-patterns Image Enhancement Embedded in Structured Light-based Methods"
+    authors: "Wei Cao, <strong>Yuping Ye*</strong>, Chu Shi, Zhan Song"
+    venue: "Asian Conference on Computer Vision (ACCV), pp. 2188–2203, 2022"
+    tags: ["CCF-C", "Co-First", "EI"]
+
+  - id: 8
+    year: "2021"
+    title: "Facial Micro-expression Analysis via a High Speed Structured Light Sensing System"
+    authors: "<strong>Yuping Ye</strong>, Zhan Song, Juan Zhao"
+    venue: "Journal of Image and Graphics, 9(1), pp. 15–19, 2021"
+    tags: ["EI"]
+
+  - id: 7
+    year: "2021"
+    title: "A full-body 3D reconstruction using planar mirrors"
+    authors: "Pengju Xie, <strong>Yuping Ye</strong>, Lijun Shu, Zhan Song"
+    venue: "IEEE International Conference on Real-time Computing and Robotics (RCAR), pp. 543–547, 2021"
+    tags: ["EI"]
+
+  - id: 6
+    year: "2021"
+    title: "An Accurate Speckle 3D Reconstruction System Based on Binocular Endoscope"
+    authors: "Junguang Guo, Feifei Gu, <strong>Yuping Ye</strong>, Zhan Song"
+    venue: "IEEE International Conference on Real-time Computing and Robotics (RCAR), pp. 703–708, 2021"
+    tags: ["EI"]
+
+  - id: 5
+    year: "2021"
+    title: "A Flexible and Accurate Calibration Method for Line Structured Light"
+    authors: "<strong>Yuping Ye</strong>, Lijun Shu, Zhan Song"
+    venue: "IEEE International Conference on Real-time Computing and Robotics (RCAR), pp. 709–713, 2021"
+    tags: ["EI"]
+
+  - id: 4
+    year: "2019"
+    title: "A Dual-SLS for Efficient 3D Scanning of Dynamic Objects"
+    authors: "Lingsheng Kong, Zhan Song, <strong>Yuping Ye</strong>, Junguang Guo, Feifei Gu"
+    venue: "IEEE International Conference on Robotics and Biomimetics (ROBIO), pp. 1756–1761, 2019"
+    tags: ["EI"]
+
+  - id: 3
+    year: "2017"
+    title: "An automatic 3D textured model building method using stripe structured light system"
+    authors: "Hualie Jiang, <strong>Yuping Ye</strong>, Zhan Song, Suming Tang, Yuming Dong"
+    venue: "International Conference on Computer Vision Systems (ICVS), Springer, pp. 615–625, 2017"
+    tags: ["EI"]
+
+  - id: 2
+    year: "2015"
+    title: "An accurate 3D point cloud registration approach for the turntable-based 3D scanning system"
+    authors: "<strong>Yuping Ye</strong>, Zhan Song"
+    venue: "IEEE International Conference on Information and Automation (ICIA), pp. 982–986, 2015"
+    tags: ["EI"]
+    link: "https://github.com/zhouyelihua/TurnCalib"
+    link_label: "Code"
+
+  - id: 1
+    year: "2016"
+    title: "A practical means for the optimization of structured light system calibration parameters"
+    authors: "<strong>Yuping Ye</strong>, Zhan Song"
+    venue: "IEEE International Conference on Image Processing (ICIP), pp. 1190–1194, 2016"
+    tags: ["CCF-C", "EI"]
+
+chinese_papers:
+  - id: 3
+    year: "2024"
+    title: "高精度锻造磨球的不良圆度和飞边视觉检测研究"
+    authors: "王卫军, 徐川, 黄晨, <strong>叶于平</strong>"
+    venue: "集成技术, 2024, 13(4): 108–116"
+
+  - id: 2
+    year: "2023"
+    title: "基于微机电系统振镜的多频相移正弦结构光系统相位展开误差分析"
+    authors: "郑东鑫, <strong>叶于平</strong>, 赵娟, 宋展"
+    venue: "集成技术, 2023, 03(02): 11–19"
+
+  - id: 1
+    year: "2022"
+    title: "基于双目内窥镜的散斑三维重建系统研究"
+    authors: "郭俊广, 谷飞飞, <strong>叶于平</strong>, 宋展"
+    venue: "集成技术, 2022, 11(01): 13–26"

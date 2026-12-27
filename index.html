@@ -2,87 +2,535 @@
 layout: default
 title: Home
 homepage: true
-description: "zhouyelihua — iOS developer and computer vision enthusiast exploring 3D vision and point-cloud processing."
+description: "Yuping Ye (叶于平) — Ph.D. (UCAS), School of Smart Ocean Science and Technology, Fujian University of Technology. Marine Machine Vision, Underwater 3D Reconstruction, and Structured Light Metrology."
 ---
 
 <div class="home-page">
+  <!-- Hero / Academic Profile -->
   <section class="home-hero">
+    <div class="home-hero-glow" aria-hidden="true"></div>
     <div class="container home-hero-inner">
       <div class="home-hero-copy">
-        <p class="home-eyebrow"><span aria-hidden="true"></span> iOS · Computer Vision · 3D</p>
-        <h1>Hi, I'm <span>{{ site.author.name }}</span>.</h1>
-        <p class="home-lead">{{ site.author.bio }}</p>
+        <p class="home-vision-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          {{ site.author.vision_cn }} · {{ site.author.vision_en }}
+        </p>
+
+        <h1>
+          {{ site.author.name }}
+          <span class="hero-cn-name">{{ site.author.cn_name }}</span>
+        </h1>
+
+        <p class="hero-affiliation">
+          <strong>{{ site.author.job }}</strong>
+          <span class="hero-affiliation-cn">{{ site.author.cn_job }} · {{ site.author.cn_office }}</span>
+        </p>
+
+        <p class="hero-degree">
+          <i class="fa fa-graduation-cap" aria-hidden="true"></i>
+          {{ site.author.degree }} (中国科学院大学 · 工学博士)
+        </p>
+
+        <p class="home-lead">
+          Focused on <strong>marine machine vision</strong>, <strong>underwater robot visual localization</strong>,
+          <strong>structured light 3D optical metrology</strong>, and <strong>3D point-cloud &amp; facial/human modeling</strong>.
+        </p>
+
+        <div class="research-tags" aria-label="Research interests">
+          <span>Marine Machine Vision</span>
+          <span>Underwater 3D Reconstruction</span>
+          <span>Structured Light Metrology</span>
+          <span>Polarization &amp; MEMS Optics</span>
+          <span>3D Point Cloud &amp; Graphics</span>
+        </div>
+
         <div class="home-actions">
-          <a class="home-button home-button-primary" href="#projects">Explore my work <span aria-hidden="true">&rarr;</span></a>
-          <a class="home-text-link" href="https://github.com/zhouyelihua">GitHub profile</a>
+          <a class="home-btn home-btn-primary" href="#publications">
+            Explore Publications <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="home-btn home-btn-outline" href="{{ site.author.scholar }}" target="_blank" rel="noopener noreferrer">
+            <i class="fa fa-graduation-cap" aria-hidden="true"></i> Google Scholar
+          </a>
+          <a class="home-btn home-btn-outline" href="{{ site.author.github }}" target="_blank" rel="noopener noreferrer">
+            <i class="fa fa-github" aria-hidden="true"></i> GitHub
+          </a>
+          <a class="home-btn home-btn-outline" href="mailto:{{ site.author.email }}">
+            <i class="fa fa-envelope-o" aria-hidden="true"></i> Email
+          </a>
+          <a class="home-btn home-btn-ghost" href="{{ site.author.fjut }}" target="_blank" rel="noopener noreferrer">
+            FJUT Faculty Page &#8599;
+          </a>
+        </div>
+
+        <div class="recruitment-banner">
+          <span class="recruitment-badge">招生 · Recruiting</span>
+          <p>
+            欢迎有志于<strong>计算机视觉、计算机图形学</strong>的；具恒心和毅力；真诚待人；不焦虑；乐观积极向上的同学报考。
+            <a href="mailto:{{ site.author.email }}">联系邮箱 &rarr;</a>
+          </p>
         </div>
       </div>
-      <div class="home-hero-art" aria-hidden="true">
-        <div class="home-orbit home-orbit-outer"></div>
-        <div class="home-orbit home-orbit-inner"></div>
-        <div class="home-art-card">
-          <span class="home-art-label">CURRENT INTERESTS</span>
-          <span class="home-art-topic">Computer vision</span>
-          <span class="home-art-topic">3D perception</span>
-          <span class="home-art-topic">iOS development</span>
-          <span class="home-art-mark">CV<span>/</span>3D</span>
+
+      <aside class="home-hero-profile">
+        <div class="profile-card">
+          <div class="profile-photo-wrap">
+            <img
+              src="{{ site.author.thumb | relative_url }}"
+              alt="Portrait of Dr. Yuping Ye (叶于平)"
+              width="240"
+              height="288"
+            >
+          </div>
+          <div class="profile-meta">
+            <div class="profile-meta-row">
+              <span class="meta-label">University</span>
+              <span class="meta-value">福建理工大学 (FJUT)</span>
+            </div>
+            <div class="profile-meta-row">
+              <span class="meta-label">Alma Mater</span>
+              <span class="meta-value">中国科学院大学 (UCAS)</span>
+            </div>
+            <div class="profile-meta-row">
+              <span class="meta-label">Office</span>
+              <span class="meta-value">智慧海洋学院 3203</span>
+            </div>
+            <div class="profile-meta-row">
+              <span class="meta-label">Email</span>
+              <span class="meta-value"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="metrics-grid" aria-label="Research output summary">
+          <div class="metric-box">
+            <span class="metric-num">20</span>
+            <span class="metric-label">SCI Journals<small>15 First / Co-First</small></span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-num">27</span>
+            <span class="metric-label">Conferences<small>8 CCF Venues</small></span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-num">24</span>
+            <span class="metric-label">Invention Patents<small>14 Granted · 5 PCT</small></span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-num">3</span>
+            <span class="metric-label">Chinese Papers<small>集成技术</small></span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- News & Highlights -->
+  <section class="home-section home-news" id="news">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">HIGHLIGHTS &amp; UPDATES</p>
+          <h2>News</h2>
+        </div>
+      </div>
+      <div class="news-list">
+        {% for item in site.data.profile.news %}
+          <article class="news-item">
+            <span class="news-year">{{ item.date }}</span>
+            <span class="news-tag news-tag-{{ item.tag | downcase }}">{{ item.tag }}</span>
+            <p class="news-text">
+              {{ item.text }}
+              {% if item.link %}
+                <a class="inline-link" href="{{ item.link }}" target="_blank" rel="noopener noreferrer">{{ item.link_label }} &#8599;</a>
+              {% endif %}
+            </p>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section class="home-section home-publications" id="publications">
+    <div class="container">
+      <div class="section-header section-header-wrap">
+        <div>
+          <p class="section-eyebrow">ACADEMIC OUTPUT · 分区以发表当年为准</p>
+          <h2>Publications</h2>
+          <p class="section-subtitle">
+            20 SCI journal articles (15 first / co-first), 27 international conference papers (8 CCF recommended), and 3 Chinese journal papers.
+            <span class="author-legend"><code>#</code> Co-First Author &nbsp;&middot;&nbsp; <code>*</code> Corresponding Author</span>
+          </p>
+        </div>
+        <a class="section-link" href="{{ site.author.scholar }}" target="_blank" rel="noopener noreferrer">
+          Full Google Scholar Profile &#8599;
+        </a>
+      </div>
+
+      <!-- Publication Type Tabs -->
+      <div class="pub-tabs" role="tablist" aria-label="Publication categories">
+        <button class="pub-tab is-active" type="button" role="tab" aria-selected="true" data-pub-tab="journals">
+          SCI Journals <span class="tab-count">{{ site.data.publications.journals | size }}</span>
+        </button>
+        <button class="pub-tab" type="button" role="tab" aria-selected="false" data-pub-tab="conferences">
+          Conferences <span class="tab-count">{{ site.data.publications.conferences | size }}</span>
+        </button>
+        <button class="pub-tab" type="button" role="tab" aria-selected="false" data-pub-tab="chinese">
+          Chinese Journals <span class="tab-count">{{ site.data.publications.chinese_papers | size }}</span>
+        </button>
+      </div>
+
+      <!-- Panel 1: SCI Journal Articles -->
+      <div class="pub-panel is-active" data-pub-panel="journals">
+        <div class="pub-filters" aria-label="Filter journal papers by topic">
+          <button class="filter-pill is-active" type="button" data-filter="all">All (20)</button>
+          <button class="filter-pill" type="button" data-filter="top">CAS Q1/Q2 TOP &amp; Q1</button>
+          <button class="filter-pill" type="button" data-filter="optical">Underwater &amp; Optical 3D</button>
+          <button class="filter-pill" type="button" data-filter="face">3D Face, Human &amp; Mesh</button>
+          <button class="filter-pill" type="button" data-filter="industrial">Calibration &amp; Industrial</button>
+        </div>
+
+        <div class="journal-list" id="journal-list">
+          {% for paper in site.data.publications.journals %}
+            <article
+              class="pub-card {% if paper.top %}pub-card-featured{% endif %}"
+              data-category="{{ paper.category }}"
+              data-top="{% if paper.top %}true{% else %}false{% endif %}"
+            >
+              <div class="pub-rail">
+                <span class="pub-index">J{% if paper.id < 10 %}0{% endif %}{{ paper.id }}</span>
+                <span class="pub-year">{{ paper.year }}</span>
+              </div>
+              <div class="pub-body">
+                <div class="pub-badges">
+                  {% for badge in paper.badges %}
+                    <span class="badge badge-{{ badge.type }}">{{ badge.text }}</span>
+                  {% endfor %}
+                </div>
+                <h3 class="pub-title">{{ paper.title }}</h3>
+                <p class="pub-authors">{{ paper.authors }}</p>
+                <p class="pub-venue">{{ paper.venue }}</p>
+                {% if paper.note %}
+                  <p class="pub-note"><i class="fa fa-bullhorn" aria-hidden="true"></i> {{ paper.note }}</p>
+                {% endif %}
+                {% if paper.links %}
+                  <div class="pub-links">
+                    {% for lnk in paper.links %}
+                      <a
+                        class="pub-link {% if lnk.kind == 'code' %}pub-link-code{% endif %}"
+                        href="{{ lnk.url }}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >{{ lnk.label }} &#8599;</a>
+                    {% endfor %}
+                  </div>
+                {% endif %}
+              </div>
+            </article>
+          {% endfor %}
+        </div>
+      </div>
+
+      <!-- Panel 2: Conference Papers -->
+      <div class="pub-panel" data-pub-panel="conferences" hidden>
+        <div class="compact-pub-list">
+          {% for paper in site.data.publications.conferences %}
+            <article class="compact-pub-item {% if paper.highlight %}is-highlighted{% endif %}">
+              <div class="pub-rail">
+                <span class="pub-index">C{% if paper.id < 10 %}0{% endif %}{{ paper.id }}</span>
+                <span class="pub-year">{{ paper.year }}</span>
+              </div>
+              <div class="pub-body">
+                <div class="pub-badges">
+                  {% for tag in paper.tags %}
+                    {% assign tlow = tag | downcase %}
+                    <span class="badge {% if tlow contains 'best' or tlow contains 'oral' %}badge-top{% elsif tlow contains 'ccf' %}badge-ccf{% elsif tlow contains 'corresponding' or tlow contains 'first' %}badge-role{% else %}badge-sci{% endif %}">{{ tag }}</span>
+                  {% endfor %}
+                </div>
+                <h3 class="pub-title">{{ paper.title }}</h3>
+                <p class="pub-authors">{{ paper.authors }}</p>
+                <p class="pub-venue">{{ paper.venue }}</p>
+                {% if paper.link %}
+                  <div class="pub-links">
+                    <a class="pub-link pub-link-code" href="{{ paper.link }}" target="_blank" rel="noopener noreferrer">{{ paper.link_label }} &#8599;</a>
+                  </div>
+                {% endif %}
+              </div>
+            </article>
+          {% endfor %}
+        </div>
+      </div>
+
+      <!-- Panel 3: Chinese Journal Papers -->
+      <div class="pub-panel" data-pub-panel="chinese" hidden>
+        <div class="compact-pub-list">
+          {% for paper in site.data.publications.chinese_papers %}
+            <article class="compact-pub-item">
+              <div class="pub-rail">
+                <span class="pub-index">CN0{{ paper.id }}</span>
+                <span class="pub-year">{{ paper.year }}</span>
+              </div>
+              <div class="pub-body">
+                <h3 class="pub-title">{{ paper.title }}</h3>
+                <p class="pub-authors">{{ paper.authors }}</p>
+                <p class="pub-venue">{{ paper.venue }}</p>
+              </div>
+            </article>
+          {% endfor %}
         </div>
       </div>
     </div>
   </section>
 
-  <section class="home-section" id="projects">
+  <!-- Research Projects & Open Source -->
+  <section class="home-section home-projects" id="projects">
     <div class="container">
-      <div class="home-section-heading">
+      <div class="section-header section-header-wrap">
         <div>
-          <p class="home-eyebrow">SELECTED WORK</p>
-          <h2>Projects</h2>
+          <p class="section-eyebrow">FUNDED RESEARCH &amp; SYSTEMS</p>
+          <h2>Projects &amp; Open Source</h2>
         </div>
-        <a class="home-text-link" href="https://github.com/zhouyelihua?tab=repositories">All repositories <span aria-hidden="true">&rarr;</span></a>
+        <a class="section-link" href="https://github.com/zhouyelihua?tab=repositories" target="_blank" rel="noopener noreferrer">
+          All GitHub Repositories &#8599;
+        </a>
       </div>
 
-      <div class="home-project-grid">
-        <article class="home-project-card">
-          <span class="home-project-index">01</span>
-          <p class="home-project-type">3D SCANNING · C++</p>
-          <h3><a href="https://github.com/zhouyelihua/TurnCalib" target="_blank" rel="noopener noreferrer">TurnCalib</a></h3>
-          <p>A point-cloud registration approach for turntable-based 3D scanning systems.</p>
-          <a class="home-card-link" href="https://github.com/zhouyelihua/TurnCalib" target="_blank" rel="noopener noreferrer" aria-label="View TurnCalib on GitHub">&rarr;</a>
-        </article>
+      <div class="projects-columns">
+        <div class="project-group">
+          <h3 class="group-title">
+            <span class="group-dot dot-teal"></span>
+            Principal Investigator — Vertical Grants <small>纵向主持</small>
+          </h3>
+          <div class="grant-list">
+            {% for p in site.data.profile.projects_vertical_pi %}
+              <div class="grant-item">
+                <div class="grant-top">
+                  <span class="status-pill {% if p.status == '在研' %}status-active{% else %}status-done{% endif %}">{{ p.status }}</span>
+                  <span class="grant-role">{{ p.role }}</span>
+                  {% if p.code %}<span class="grant-code">{{ p.code }}</span>{% endif %}
+                </div>
+                <p class="grant-title">{{ p.title }}</p>
+                <p class="grant-org">{{ p.org }}</p>
+              </div>
+            {% endfor %}
+          </div>
+        </div>
 
-        <article class="home-project-card">
-          <span class="home-project-index">02</span>
-          <p class="home-project-type">COMPUTER VISION · 3D</p>
-          <h3><a href="https://github.com/zhouyelihua/3DUNDERWORLD-Structured-Light-Scanner" target="_blank" rel="noopener noreferrer">Structured Light Scanner</a></h3>
-          <p>A high-accuracy structured-light scanner project for 3D reconstruction.</p>
-          <a class="home-card-link" href="https://github.com/zhouyelihua/3DUNDERWORLD-Structured-Light-Scanner" target="_blank" rel="noopener noreferrer" aria-label="View Structured Light Scanner on GitHub">&rarr;</a>
-        </article>
+        <div class="project-group">
+          <h3 class="group-title">
+            <span class="group-dot dot-blue"></span>
+            Principal Investigator — Industry &amp; Teaching <small>横向与教改主持</small>
+          </h3>
+          <div class="grant-list">
+            {% for p in site.data.profile.projects_horizontal_pi %}
+              <div class="grant-item">
+                <div class="grant-top">
+                  <span class="status-pill {% if p.status == '在研' %}status-active{% else %}status-done{% endif %}">{{ p.status }}</span>
+                  <span class="grant-role">{{ p.role }}</span>
+                </div>
+                <p class="grant-title">{{ p.title }}</p>
+                <p class="grant-org">{{ p.org }}</p>
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
 
-        <article class="home-project-card">
-          <span class="home-project-index">03</span>
-          <p class="home-project-type">iOS · OBJECTIVE-C</p>
-          <h3><a href="https://github.com/zhouyelihua/YHPullDownMenu" target="_blank" rel="noopener noreferrer">YHPullDownMenu</a></h3>
-          <p>A reusable pull-down menu component for iOS interfaces.</p>
-          <a class="home-card-link" href="https://github.com/zhouyelihua/YHPullDownMenu" target="_blank" rel="noopener noreferrer" aria-label="View YHPullDownMenu on GitHub">&rarr;</a>
-        </article>
+      <details class="collapsible-block">
+        <summary>
+          <span>Major National, Municipal &amp; Joint-Lab Projects Participated (参与重大项目 · {{ site.data.profile.projects_participant | size }})</span>
+          <span class="summary-hint"><span class="hint-closed">Expand</span><span class="hint-open">Collapse</span></span>
+        </summary>
+        <ul class="participant-list">
+          {% for p in site.data.profile.projects_participant %}
+            <li>
+              <strong>{{ p.title }}</strong>
+              <span>{{ p.meta }}</span>
+            </li>
+          {% endfor %}
+        </ul>
+      </details>
+
+      <div class="repos-block">
+        <h3 class="group-title">
+          <span class="group-dot dot-navy"></span>
+          Selected Code &amp; Datasets <small>开源代码与数据集</small>
+        </h3>
+        <div class="repo-grid">
+          {% for r in site.data.profile.repos %}
+            <a class="repo-card" href="{{ r.url }}" target="_blank" rel="noopener noreferrer">
+              <span class="repo-tag">{{ r.tag }}</span>
+              <h4>{{ r.name }} <span aria-hidden="true">&#8599;</span></h4>
+              <p>{{ r.desc }}</p>
+            </a>
+          {% endfor %}
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="home-writing" id="writing">
+  <!-- Honors, Academic Service & Patents -->
+  <section class="home-section home-achievements" id="achievements">
     <div class="container">
-      <div class="home-section-heading">
+      <div class="section-header">
         <div>
-          <p class="home-eyebrow">FROM THE BLOG</p>
-          <h2>Notes &amp; writing</h2>
+          <p class="section-eyebrow">RECOGNITION &amp; INTELLECTUAL PROPERTY</p>
+          <h2>Honors, Service &amp; Patents</h2>
         </div>
-        <a class="home-text-link" href="{{ '/feed.xml' | relative_url }}">RSS feed <span aria-hidden="true">&rarr;</span></a>
+      </div>
+
+      <div class="two-col-grid">
+        <div class="info-panel">
+          <h3 class="panel-heading">Honors &amp; Awards <small>所获荣誉</small></h3>
+          <ul class="award-list">
+            {% for a in site.data.profile.awards %}
+              <li>
+                <span class="award-year">{{ a.year }}</span>
+                <div>
+                  <strong>
+                    {% if a.link %}
+                      <a href="{{ a.link }}" target="_blank" rel="noopener noreferrer">{{ a.title }} &#8599;</a>
+                    {% else %}
+                      {{ a.title }}
+                    {% endif %}
+                  </strong>
+                  <p>{{ a.detail }}</p>
+                </div>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+
+        <div class="info-panel">
+          <h3 class="panel-heading">Academic Service <small>学术兼职与社会活动</small></h3>
+          <ul class="service-list">
+            {% for s in site.data.profile.services %}
+              <li>
+                <span class="service-role">{{ s.role }}</span>
+                <p>{{ s.detail }}</p>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+
+      <!-- Patents Overview + Expandable Catalog -->
+      <div class="patents-card">
+        <div class="patents-header">
+          <div>
+            <h3>Patents &amp; Technology Transfer <small>专利与成果转化</small></h3>
+            <p>
+              24 invention patents (<strong>14 granted</strong>, <strong>3 commercialized / transferred</strong>),
+              <strong>5 PCT international patents</strong>, and <strong>1 utility model patent</strong>.
+            </p>
+          </div>
+          <div class="patent-chips">
+            <span>5 PCT Patents</span>
+            <span>14 Granted Inventions</span>
+            <span>3 Transferred</span>
+          </div>
+        </div>
+
+        <details class="collapsible-block collapsible-nested">
+          <summary>
+            <span>View Full Patent List (PCT, Invention &amp; Utility Model)</span>
+            <span class="summary-hint"><span class="hint-closed">Expand</span><span class="hint-open">Collapse</span></span>
+          </summary>
+          <div class="patent-lists">
+            <h4>PCT International Patents (5)</h4>
+            <ol>
+              {% for pat in site.data.profile.patents_pct %}
+                <li>{{ pat }}</li>
+              {% endfor %}
+            </ol>
+
+            <h4>Chinese Invention Patents ({{ site.data.profile.patents_invention | size }} Listed · 24 Total)</h4>
+            <ol>
+              {% for pat in site.data.profile.patents_invention %}
+                <li>{{ pat }}</li>
+              {% endfor %}
+            </ol>
+
+            <h4>Utility Model Patent (1)</h4>
+            <ol>
+              {% for pat in site.data.profile.patents_utility %}
+                <li>{{ pat }}</li>
+              {% endfor %}
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teaching, Mentoring & Competitions -->
+  <section class="home-section home-teaching" id="teaching">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">EDUCATION &amp; MENTORING</p>
+          <h2>Teaching, Students &amp; Competitions</h2>
+        </div>
+      </div>
+
+      <div class="two-col-grid">
+        <div class="info-panel">
+          <h3 class="panel-heading">Courses Taught <small>主讲课程</small></h3>
+          <div class="course-list">
+            {% for c in site.data.profile.courses %}
+              <div class="course-item">
+                <strong>{{ c.name }}</strong>
+                <span class="course-en">{{ c.en }}</span>
+                <p>{{ c.meta }}</p>
+              </div>
+            {% endfor %}
+          </div>
+
+          <h3 class="panel-heading panel-heading-spaced">Mentored Students <small>指导/合作指导学生去向</small></h3>
+          <ul class="student-list">
+            {% for st in site.data.profile.students %}
+              <li>
+                <span class="student-year">{{ st.year }}</span>
+                <div>
+                  <strong>{{ st.name }}</strong> <span class="student-origin">({{ st.origin }})</span>
+                  <p>&rarr; {{ st.dest }}</p>
+                </div>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+
+        <div class="info-panel">
+          <h3 class="panel-heading">Student Competition Awards Guided <small>指导学科竞赛</small></h3>
+          <div class="comp-list">
+            {% for comp in site.data.profile.competitions %}
+              <div class="comp-item">
+                <span class="comp-badge">{{ comp.level }}</span>
+                <h4>{{ comp.title }}</h4>
+                <p class="comp-project">{{ comp.project }}</p>
+                <p class="comp-team">{{ comp.team }}</p>
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Existing Blog Notes -->
+  <section class="home-section home-writing" id="writing">
+    <div class="container">
+      <div class="section-header section-header-wrap">
+        <div>
+          <p class="section-eyebrow">FROM THE ARCHIVE</p>
+          <h2>Technical Notes &amp; Blog</h2>
+        </div>
+        <a class="section-link" href="{{ '/feed.xml' | relative_url }}">RSS Feed &#8599;</a>
       </div>
 
       <div class="home-post-list">
         {% for post in site.posts %}
           <article class="home-post">
-            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
             <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
             <span class="home-post-arrow" aria-hidden="true">&rarr;</span>
           </article>
@@ -91,3 +539,41 @@ description: "zhouyelihua — iOS developer and computer vision enthusiast explo
     </div>
   </section>
 </div>
+
+<script>
+(function () {
+  var tabs = document.querySelectorAll('[data-pub-tab]');
+  var panels = document.querySelectorAll('[data-pub-panel]');
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      var target = tab.getAttribute('data-pub-tab');
+      tabs.forEach(function (t) {
+        var active = t === tab;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      panels.forEach(function (p) {
+        var match = p.getAttribute('data-pub-panel') === target;
+        p.classList.toggle('is-active', match);
+        p.hidden = !match;
+      });
+    });
+  });
+
+  var filters = document.querySelectorAll('[data-filter]');
+  var cards = document.querySelectorAll('#journal-list .pub-card');
+  filters.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var mode = btn.getAttribute('data-filter');
+      filters.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+      cards.forEach(function (card) {
+        var show =
+          mode === 'all' ||
+          (mode === 'top' && card.getAttribute('data-top') === 'true') ||
+          card.getAttribute('data-category') === mode;
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+})();
+</script>

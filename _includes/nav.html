@@ -1,12 +1,16 @@
-
 <nav class="nav">
   <div class="container">
-    <h1 class="logo"><a href="{{ '/' | relative_url }}">{{ site.title }}<span>{{ site.title2 }}</span></a></h1>
+    <h1 class="logo">
+      <a href="{{ '/' | relative_url }}">{{ site.title }}<span>{{ site.title2 }}</span></a>
+    </h1>
     <ul class="navbar">
+      <li><a href="{{ '/' | relative_url }}#news">News</a></li>
+      <li><a href="{{ '/' | relative_url }}#publications">Publications</a></li>
       <li><a href="{{ '/' | relative_url }}#projects">Projects</a></li>
-      <li><a href="{{ '/' | relative_url }}#writing">Writing</a></li>
-      <li><a href="{{ '/about/' | relative_url }}">About</a></li>
-      <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+      <li><a href="{{ '/' | relative_url }}#achievements">Honors &amp; Patents</a></li>
+      <li><a href="{{ '/' | relative_url }}#teaching">Teaching</a></li>
+      <li><a href="{{ '/' | relative_url }}#writing">Blog</a></li>
+      <li><a class="nav-external" href="{{ site.author.fjut }}" target="_blank" rel="noopener noreferrer">FJUT &#8599;</a></li>
     </ul>
   </div>
 </nav>

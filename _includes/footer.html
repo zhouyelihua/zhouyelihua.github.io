@@ -1,5 +1,18 @@
 <footer class="site-footer">
-  <div class="container">
+  <div class="container site-footer-inner">
+    <div class="site-footer-info">
+      <p class="site-footer-name"><strong>{{ site.author.name }} ({{ site.author.cn_name }})</strong> · {{ site.author.cn_job }}</p>
+      <p class="site-footer-meta">Office: {{ site.author.cn_office }} · 福建省福州市闽侯县上街镇学府南路69号 (350118)</p>
+    </div>
+    <div class="site-footer-links">
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      <a href="{{ site.author.scholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      <a href="{{ site.author.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="{{ site.author.fjut }}" target="_blank" rel="noopener noreferrer">FJUT Profile</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </div>
+  </div>
+  <div class="container site-footer-copy">
     <small class="block">&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}. All rights reserved.</small>
   </div>
 </footer>
