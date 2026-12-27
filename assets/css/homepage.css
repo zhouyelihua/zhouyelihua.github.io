@@ -84,6 +84,7 @@ body {
 .site-header .logo a {
   color: var(--navy) !important;
   text-decoration: none !important;
+  white-space: nowrap;
 }
 
 .site-header .logo a span {
@@ -114,6 +115,7 @@ body {
   font-size: 13.5px;
   font-weight: 500;
   text-decoration: none !important;
+  white-space: nowrap;
   transition: color 140ms ease, background 140ms ease;
 }
 
@@ -229,14 +231,28 @@ body {
 }
 
 .hero-degree {
+  display: flex;
+  align-items: center;
+  gap: 7px;
   margin: 0 0 18px;
   color: var(--ink-muted);
   font-size: 13.5px;
 }
 
-.hero-degree .fa {
-  margin-right: 6px;
+.inline-icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  vertical-align: -2px;
+}
+
+.hero-degree .inline-icon {
   color: var(--teal);
+}
+
+.inline-icon-amber {
+  color: var(--amber);
+  margin-right: 4px;
 }
 
 .home-lead {
